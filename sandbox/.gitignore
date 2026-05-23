@@ -1,0 +1,9 @@
+# Sandbox = experimental scratch space.
+# Ignore semua kecuali README, .gitignore, dan referensi script yang sudah committed.
+
+*
+
+!.gitignore
+!README.md
+!record_frames.py
+!test_roboflow_workflow.py
